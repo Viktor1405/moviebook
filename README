@@ -1,0 +1,47 @@
+# README
+// filepath: c:\Users\doggy\Dropbox\mysite\README
+
+# MovieBook
+
+MovieBook je webová aplikace pro správu filmů postavená na frameworku Django.
+
+## Funkce
+- Přidávání, editace a mazání filmů (pouze administrátor)
+- Správa žánrů a tagů
+- Registrace a přihlášení uživatelů
+- Zobrazení detailů filmu včetně režiséra, žánru a tagů
+- Uživatelské role (běžný uživatel, administrátor)
+
+## Instalace
+1. Naklonujte repozitář:
+   ```
+   git clone <repo-url>
+   ```
+2. Nainstalujte závislosti:
+   ```
+   pip install -r requirements.txt
+   ```
+3. Proveďte migrace databáze:
+   ```
+   python manage.py migrate
+   ```
+4. Spusťte server:
+   ```
+   python manage.py runserver
+   ```
+
+## Struktura projektu
+- `moviebook/` – hlavní Django aplikace (modely, views, šablony, statické soubory)
+- `db.sqlite3` – databáze
+- `manage.py` – spouštěcí skript Django
+
+## Použité technologie
+- Django
+- Bootstrap (CSS/JS)
+
+## Poznámky
+- Pro administraci je potřeba účet s příznakem `is_admin`.
+- Statické soubory (Bootstrap) jsou uloženy v `moviebook/static/`.
+
+## Autor
+Viktor Hostacky (viktor.hostacky@gmail.com)
